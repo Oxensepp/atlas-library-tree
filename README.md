@@ -137,8 +137,6 @@ and of the artists it finds for you, to [MusicBrainz](https://musicbrainz.org) a
 - foobar2000 2.0 or newer, 64-bit or 32-bit, on Windows 10 or 11
 - Ratings, play counts and *date added* need the Playback Statistics component (foo_playcount)
 
-A macOS version is planned.
-
 ## Installation
 
 1. Download `foo_atlas-<version>.fb2k-component` from the [releases](../../releases/latest).
@@ -175,7 +173,8 @@ Library Tree* in the main menu.
 
 ## Feedback
 
-Bug reports and suggestions are welcome, in the [issues](../../issues) or in the Hydrogenaudio forum thread.
+Bug reports and suggestions are welcome, in the [issues](../../issues) or in the
+[Hydrogenaudio forum thread](https://hydrogenaudio.org/index.php/topic,130371.0.html).
 
 ## License
 
