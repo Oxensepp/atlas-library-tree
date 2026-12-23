@@ -34,6 +34,10 @@ Windows · Default UI and Columns UI · 64 and 32 bit · light and dark
   panels act as one browser and share their look.
 - **Any view in any column:** tree, covers, track list or map, switched with the four buttons at the top.
 - A panel can also show the active playlist, a fixed playlist or the playback queue instead of the library.
+- **As much or as little as you like:** *Panel → Show* hides the search field, filters, target playlist, view row and status
+  line one by one. Everything stays available with a right-click.
+- **Covers per row:** automatic, or a fixed number, so that the covers grow with the panel (right-click → *View*).
+- On request all views follow the playing track: tree, covers and track list select it, the maps fly to its artist.
 
 | Views | |
 |---|---|
@@ -44,7 +48,13 @@ Windows · Default UI and Columns UI · 64 and 32 bit · light and dark
 | Your own | Up to six levels from a list of fields or as title formatting, for example Genre › Composer › Album |
 
 *New view…* in the view menu starts with the current view and shows how a track of yours is sorted in. Patterns from
-other library viewers can be pasted.
+other library viewers can be pasted, also those with `|` inside `$if()` or with `$puts()` and `$get()` across levels. If such
+a pattern returns nothing for a track, the track is hidden. Some additions known from Library Tree work as well:
+
+- `$nodisplay{X}` sorts by X without showing it. Newest albums first:
+  `$nodisplay{$sub(99999,%date%)}%album%`
+- `$swapbranchprefix{%<artist>%}` shows “The Beatles” as “Beatles, The”, `$stripbranchprefix{%<artist>%}` as “Beatles”
+- `%<artist>%¦%<composer>%` puts both on the same level: a track appears under each of its artists and composers
 
 <img src="screenshots/13-new-view.png" width="500" alt="New view">\
 *A view of your own with four levels. The preview shows where a track ends up.*
@@ -160,7 +170,7 @@ Atlas sends what you click to a playlist called *Library Viewer Selection*. Choo
 | Ctrl + Q | Add to the playback queue |
 | Ctrl + F, or just type | Search |
 | Ctrl + L | Show the playing track |
-| Ctrl + wheel | Cover size |
+| Ctrl + wheel | More or fewer covers per row |
 | Alt + Left / Right | Previous / next theme |
 | F11 | Fullscreen |
 | F1 | All keys and mouse actions |
