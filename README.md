@@ -6,9 +6,10 @@ maps of your whole collection, in one panel.
 The focus is on **performance**, also with very large libraries, and on **ease of use**. No scripting, no query language
 needed (but still possible).
 
-Windows · Default UI and Columns UI · 64 and 32 bit · light and dark
+Windows · Default UI and Columns UI · 64 and 32 bit · light and dark\
+English, German, French, Spanish, Simplified Chinese
 
-**[Download the latest version](../../releases/latest)** · [foobar2000 component page](https://www.foobar2000.org/components/view/foo_atlas)
+**[Download the latest version](../../releases/latest)** · [Changelog](CHANGELOG.md) · [foobar2000 component page](https://www.foobar2000.org/components/view/foo_atlas)
 
 <img src="screenshots/01-hero.png" width="860" alt="Atlas Library Tree in foobar2000">\
 *139,320 tracks as a music city. A click on the Jazz district lists its albums on the right.*
@@ -123,7 +124,8 @@ F11 shows any view in fullscreen, across one or several monitors.
 *Right-click → Statistics report: for the whole library, everything shown or just your selection.*
 
 A self-contained web page with charts and tables: growth, release years, genres, artists, ratings, listening, formats,
-tag gaps and records. It is created on your computer and loads nothing from the internet.
+tag gaps and records. It is created on your computer and loads nothing from the internet. Tracks of CUE sheets whose audio
+file is missing are not counted.
 
 <img src="screenshots/11-recommendations.png" width="760" alt="Recommendations">\
 *Optional: artists to discover and albums missing from the artists you like.*
@@ -135,7 +137,7 @@ and of the artists it finds for you, to [MusicBrainz](https://musicbrainz.org) a
 ## Presets and themes
 
 - **65 built-in presets** for one, two and three columns, new arrivals and the city, plus your own. A preset stores the
-  complete panel. Export and import them to share.
+  complete panel. Export and import them to share. *Use for new panels* makes the current look the default.
 - **24 color themes** plus your own: light and dark, retro (C64, Amiga, NES, LCARS …) or colors taken from the album art.
 - The cover as a blurred background, or a transparent panel that shows your layout behind it.
 
@@ -160,6 +162,7 @@ and of the artists it finds for you, to [MusicBrainz](https://musicbrainz.org) a
 ## Usage
 
 Atlas sends what you click to a playlist called *Library Viewer Selection*. Choose another one at the top right.
+If a click should only select, switch off *Panel → Click sends to the target playlist* in the context menu.
 
 | Action | Effect |
 |---|---|
@@ -178,13 +181,18 @@ Atlas sends what you click to a playlist called *Library Viewer Selection*. Choo
 
 Maps: drag to move, wheel to zoom, *Home* shows everything.
 
-Settings: *Preferences → Media Library → Atlas Library Tree*. For your own keyboard shortcuts, see *View → Atlas
+Settings: *Preferences → Media Library → Atlas Library Tree*, among them the language (a translation of your own is possible
+too) and the folder for cache and reports. For your own keyboard shortcuts, see *View → Atlas
 Library Tree* in the main menu.
 
 ## Feedback
 
 Bug reports and suggestions are welcome, in the [issues](../../issues) or in the
 [Hydrogenaudio forum thread](https://hydrogenaudio.org/index.php/topic,130371.0.html).
+
+## Credits
+
+Chinese translation: Xyun provided the terms and reviewed the texts.
 
 ## License
 
