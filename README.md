@@ -38,6 +38,7 @@ English, German, French, Spanish, Simplified Chinese
 - **As much or as little as you like:** *Panel → Show* hides the search field, filters, target playlist, view row and status
   line one by one. Everything stays available with a right-click.
 - **Covers per row:** automatic, or a fixed number, so that the covers grow with the panel (right-click → *View*).
+- **Missing covers** can show foobar2000's stub image (right-click → *View*).
 - On request all views follow the playing track: tree, covers and track list select it, the maps fly to its artist.
 
 | Views | |

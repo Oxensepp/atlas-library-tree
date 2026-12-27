@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.1
+
+- **Faster start:** foobar2000 responds sooner after launch and the views are up to date earlier. Memory for the search is only used once you search.
+- **Smoother scrolling**, above all in the cover view.
+- **File sizes count each file once**, also with CUE sheets and SACD images. Before, a file was counted for every track in it.
+- **Missing covers:** on request, foobar2000's stub image is shown there. *Right-click → View → Stub image of foobar2000 where a cover is missing*
+- Maps: a genre with only a few artists is now part of its parent genre, or of “Other” if it has none. Before, it could end up in a genre that is merely related.
+- Cover view: short marks next to the scroll bar instead of names that covered the albums on the right.
+- User interface font is used with its weight and italics, not just its name and size.
+- More texts are translated: the commands in the main menu, color themes, preferences pages and the About text. Scripts still call the commands by their English names. The Chinese translation was revised by Xyun.
+- Columns UI: Atlas is listed in the same group as the built-in panels, also in translated versions.
+
 ## 1.2.0
 
 - **Crash on exit fixed:** foobar2000 could crash when closing after Atlas had been used, seen with AMD graphics.
