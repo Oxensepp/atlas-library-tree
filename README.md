@@ -12,7 +12,7 @@ English, German, French, Spanish, Simplified Chinese
 **[Download the latest version](../../releases/latest)** · [Changelog](CHANGELOG.md) · [foobar2000 component page](https://www.foobar2000.org/components/view/foo_atlas)
 
 <img src="screenshots/01-hero.png" width="860" alt="Atlas Library Tree in foobar2000">\
-*139,320 tracks as a music city. A click on the Jazz district lists its albums on the right.*
+*139,330 tracks as a music city. A click on the Jazz district lists its albums on the right.*
 
 ## Highlights
 
@@ -29,16 +29,19 @@ English, German, French, Spanish, Simplified Chinese
 ![One column and three columns](screenshots/02-columns.png)\
 *Left: one column. Right: three columns, still a single panel.*
 
-- **All in one panel:** right-click → *Panel* → *Single column*, *Two columns* or *Three columns*. The columns are
-  already linked, each filters the next one. The dividers can be dragged.
+- **The three-dots button (⋯)** at the top right holds everything about the panel: views, statistics, themes, presets and
+  settings. A right-click on an empty spot opens the same menu, a right-click on an entry is about that entry.
+- **All in one panel:** ⋯ → *Panel* → *Single column*, *Two columns* or *Three columns*. The columns are already linked, each filters the next one. The dividers can be dragged.
 - **The classic way:** put several Atlas panels anywhere in your layout and link them with *Panel → Source*. Linked
   panels act as one browser and share their look.
 - **Any view in any column:** tree, covers, track list or map, switched with the four buttons at the top.
-- A panel can also show the active playlist, a fixed playlist or the playback queue instead of the library.
+- A panel can also show the active playlist, a fixed playlist or the playback queue instead of the library. In a panel that
+  shows a playlist, a click selects the tracks in that playlist and a double-click plays them there; nothing is copied.
 - **As much or as little as you like:** *Panel → Show* hides the search field, filters, target playlist, view row and status
   line one by one. Everything stays available with a right-click.
-- **Covers per row:** automatic, or a fixed number, so that the covers grow with the panel (right-click → *View*).
-- **Missing covers** can show foobar2000's stub image (right-click → *View*).
+- **Covers per row:** automatic, or a fixed number, so that the covers grow with the panel (⋯ → *View*).
+- **Covers only:** a wall of covers without names and gaps; the tooltip shows the names (⋯ → *View*).
+- **Missing covers** can show foobar2000's stub image (⋯ → *View*).
 - On request all views follow the playing track: tree, covers and track list select it, the maps fly to its artist.
 
 | Views | |
@@ -49,9 +52,13 @@ English, German, French, Spanish, Simplified Chinese
 | Maps | Tiles, time map, city |
 | Your own | Up to six levels from a list of fields or as title formatting, for example Genre › Composer › Album |
 
+<img src="screenshots/14-covers-only.png" width="620" alt="Covers only">\
+*Covers only: the album view without names and gaps.*
+
 *New view…* in the view menu starts with the current view and shows how a track of yours is sorted in. Patterns from
 other library viewers can be pasted, also those with `|` inside `$if()` or with `$puts()` and `$get()` across levels. If such
-a pattern returns nothing for a track, the track is hidden. Some additions known from Library Tree work as well:
+a pattern returns nothing for a track, the track is hidden. Some additions known from Library Tree work as well; *Pattern
+help* in the dialog explains them all with examples:
 
 - `$nodisplay{X}` sorts by X without showing it. Newest albums first:
   `$nodisplay{$sub(99999,%date%)}%album%`
@@ -64,13 +71,14 @@ a pattern returns nothing for a track, the track is hidden. Some additions known
 <img src="screenshots/04-track-list.png" width="700" alt="Track list">\
 *Genre, album artist and a sortable track list.*
 
-You can choose the number on the right of each row: tracks, albums, duration, size, years, rating, play count, last
-played, date added, dynamic range, BPM or any field of your own.
+You can choose the number on the right of each row: tracks, albums, sub-items, duration, size, years, rating, play count,
+last played, date added, dynamic range, BPM or any field of your own.
 
 ## Search and editable filters
 
 <img src="screenshots/03-search.png" width="620" alt="Search with covers">\
-*Search results as covers. Views, columns and maps all follow the search.*
+*Search results as covers. Views, columns and maps all follow the search. The arrow in the search field lists earlier
+searches.*
 
 <img src="screenshots/05-filters.png" width="580" alt="Filters">\
 *Filter menu, active filters as chips, and the filter editor with its live count.*
@@ -82,14 +90,14 @@ played, date added, dynamic range, BPM or any field of your own.
 - **Like now playing:** same artist, album, genre, year or decade as the current track. Or drag tracks onto the filter
   bar.
 - **Newest only:** the latest 100, 500 or 1000 albums or tracks, for the whole library or per genre.
-- **For experts:** `{ }` shows the foobar2000 query behind the chips, ready to edit.
+- **For experts:** *Show query* in the filter menu shows the foobar2000 query behind the chips, ready to edit.
 - *New autoplaylist* turns filters, search and selection into a playlist that foobar2000 keeps up to date.
 
 ## Editable sort order
 
 <img src="screenshots/06-sort-order.png" width="380" alt="Sort order">
 
-Right-click → *Sort albums by*: year, name or folder. *Edit sort order…* offers two fields each for albums and for the
+⋯ → *Sort albums by*: year, name or folder. *Edit sort order…* offers two fields each for albums and for the
 tracks of an album, ascending or descending, from the list or as title formatting. Leading words such as “The” can be
 ignored. The setting applies to all panels, and the playlist gets the same order.
 
@@ -98,8 +106,11 @@ ignored. The setting applies to all panels, and the playlist gets the same order
 The maps show all artists of your library, arranged by genre. You can zoom, search, filter and click. They use only your
 own tags and a built-in table of about 230 genres, no internet.
 
+Every artist appears **once**, in the genre most of their tracks have, and counts there with all of their tracks. If some of
+them have another genre, the sign under the mouse says so: “Frank Zappa · Progressive Rock: 1,259 of 1,286 tracks”.
+
 <img src="screenshots/07-tiles.png" width="700" alt="Tiles">\
-***Tiles:** every artist is a tile, related genres are neighbors. Miles Davis is selected here.*
+***Tiles:** every artist is a tile, related genres are neighbors. Frank Zappa is selected here.*
 
 <img src="screenshots/08-time-map.png" width="700" alt="Time map">\
 ***Time map:** genres start around the time they emerged, artists appear with their first album in your library. Funk is selected
@@ -122,7 +133,7 @@ F11 shows any view in fullscreen, across one or several monitors.
 ## Statistics report
 
 <img src="screenshots/10-statistics.png" width="760" alt="Statistics report">\
-*Right-click → Statistics report: for the whole library, everything shown or just your selection.*
+*⋯ → Statistics report: for the whole library, everything shown or just your selection.*
 
 A self-contained web page with charts and tables: growth, release years, genres, artists, ratings, listening, formats,
 tag gaps and records. It is created on your computer and loads nothing from the internet. Tracks of CUE sheets whose audio
@@ -158,12 +169,14 @@ and of the artists it finds for you, to [MusicBrainz](https://musicbrainz.org) a
    - **Default UI:** *View → Layout → Enable layout editing*, right-click an area, *Add New UI Element → Media Library
      Viewers → Atlas Library Tree*.
    - **Columns UI:** *Preferences → Columns UI → Layout*, add *Atlas Library Tree* (category *Panels*).
-4. Right-click the panel and pick a preset.
+4. Click ⋯ at the top right and pick a preset.
 
 ## Usage
 
-Atlas sends what you click to a playlist called *Library Viewer Selection*. Choose another one at the top right.
-If a click should only select, switch off *Panel → Click sends to the target playlist* in the context menu.
+Atlas sends what you click to a playlist called *Library Viewer Selection*. Click its name at the top right to choose another
+one, create a new one or use one playlist per view. All panels share this playlist; with *Only for this panel* in the same
+menu, a panel gets its own.
+If a click should only select, switch off ⋯ → *Panel → Click sends to the target playlist*.
 
 | Action | Effect |
 |---|---|
@@ -173,12 +186,14 @@ If a click should only select, switch off *Panel → Click sends to the target p
 | Ctrl + Shift + Enter | Send to a new playlist |
 | Ctrl + Q | Add to the playback queue |
 | Ctrl + F, or just type | Search |
+| Alt + Down in the search field | Earlier searches |
 | Ctrl + L | Show the playing track |
 | Ctrl + wheel | More or fewer covers per row |
 | Alt + Left / Right | Previous / next theme |
 | F11 | Fullscreen |
 | F1 | All keys and mouse actions |
-| Right-click | Everything else |
+| Right-click | Everything about the entry |
+| ⋯, or right-click on an empty spot | Everything about the panel |
 
 Maps: drag to move, wheel to zoom, *Home* shows everything.
 

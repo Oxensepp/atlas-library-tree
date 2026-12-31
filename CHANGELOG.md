@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.3.0
+
+- **New ⋯ button at the top right** for everything about the panel: views, statistics, themes, presets and settings. A right-click on an entry is now about that entry, a right-click on an empty spot opens the same menu as the button. The button replaces `{ }`; the query is now under *Show query* in the filter menu.
+- **Search history:** the arrow in the search field lists your last searches. Or press Alt + Down there.
+- **Covers only:** a wall of covers without names and gaps. The tooltip shows the names. *⋯ → View → Covers only*
+- **Own target playlist for a panel:** two Atlas panels can now fill two different playlists. *Click the playlist name at the top right → Only for this panel*
+- **New playlist…** in the same menu creates a playlist and uses it as the target. The tooltip shows the full name.
+- **Playlist as the source of a panel:** a click now selects the tracks in that playlist and a double-click plays them there, instead of copying them. Copying is still in the right-click menu.
+- **Statistic “Sub-items”:** how many entries are directly below, for example albums per artist. *⋯ → Statistic*
+- **Pattern help** in the dialog for your own views explains levels and the special functions, with examples.
+- Filters sit next to the view name if there is room, so the list gets more space.
+- Maps: if an artist also has tracks in other genres, the sign under the mouse says how many belong to the genre shown, for example “Progressive Rock: 1,259 of 1,286 tracks”.
+- Covers added to a folder later show up on their own. Use *Reload covers* for covers you have replaced.
+- Fixed: with *One playlist per view* and several columns, the button named the playlist of the first column instead of the last one, which is where the tracks go.
+
 ## 1.2.1
 
 - **Faster start:** foobar2000 responds sooner after launch and the views are up to date earlier. Memory for the search is only used once you search.
